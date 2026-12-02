@@ -1,0 +1,467 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#082d46">
+<meta name="description" content="MXP Logistics and Construction. Logistics, construction and business solutions in South Africa.">
+<title>MXP Logistics and Construction | Moving Today, Building Tomorrow</title>
+
+<style>
+:root {
+  --navy: #082d46;
+  --blue: #104c68;
+  --teal: #16b6a3;
+  --light: #f2f6f8;
+  --white: #ffffff;
+  --dark: #182b38;
+  --muted: #647785;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--dark);
+  line-height: 1.65;
+  background: white;
+}
+
+a { text-decoration: none; }
+
+header {
+  background: var(--navy);
+  color: white;
+  padding: 17px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 29px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.logo span { color: var(--teal); }
+
+.logo small {
+  display: block;
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #d4e5ed;
+}
+
+nav {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+}
+
+nav a {
+  color: white;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+nav a:hover { color: var(--teal); }
+
+.hero {
+  min-height: 570px;
+  padding: 100px 7%;
+  display: flex;
+  align-items: center;
+  color: white;
+  background:
+    linear-gradient(90deg, rgba(5,30,48,.96), rgba(5,30,48,.65)),
+    url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1800&q=85')
+    center/cover;
+}
+
+.hero-content { max-width: 720px; }
+
+.eyebrow {
+  color: var(--teal);
+  font-weight: bold;
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 7vw, 66px);
+  line-height: 1.1;
+  margin: 20px 0;
+}
+
+.hero h1 span { color: var(--teal); }
+
+.hero p {
+  font-size: 17px;
+  color: #e0eaf0;
+  max-width: 580px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 25px;
+  border-radius: 5px;
+  background: var(--teal);
+  color: #062b3e;
+  font-weight: bold;
+  margin: 5px 8px 5px 0;
+}
+
+.btn-outline {
+  border: 1px solid white;
+  background: transparent;
+  color: white;
+}
+
+section { padding: 75px 7%; }
+
+.section-title {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 42px;
+}
+
+.section-title h2 {
+  color: var(--navy);
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.section-title p { color: var(--muted); }
+
+.about {
+  background: var(--light);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: center;
+}
+
+.about h2 {
+  color: var(--navy);
+  font-size: 32px;
+  margin-bottom: 18px;
+}
+
+.about p { color: var(--muted); margin-bottom: 15px; }
+
+.about-image {
+  width: 100%;
+  min-height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.service-card {
+  padding: 28px;
+  border-radius: 9px;
+  border: 1px solid #e0e9ed;
+  background: white;
+  box-shadow: 0 5px 20px rgba(8,45,70,.05);
+}
+
+.service-icon {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.service-card h3 {
+  color: var(--navy);
+  margin-bottom: 10px;
+}
+
+.service-card p { color: var(--muted); }
+
+.why {
+  background: var(--navy);
+  color: white;
+}
+
+.why .section-title h2 { color: white; }
+.why .section-title p { color: #d1e1e8; }
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.why-item {
+  padding: 22px;
+  border-left: 3px solid var(--teal);
+  background: rgba(255,255,255,.06);
+}
+
+.why-item h3 { margin-bottom: 8px; }
+.why-item p { color: #d1e1e8; font-size: 14px; }
+
+.cta {
+  text-align: center;
+  background: var(--teal);
+  color: var(--navy);
+}
+
+.cta h2 { font-size: 32px; margin-bottom: 12px; }
+
+.cta .btn {
+  background: var(--navy);
+  color: white;
+  margin-top: 20px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+}
+
+.contact-info h3 { color: var(--navy); margin-bottom: 15px; }
+.contact-info p { margin-bottom: 12px; color: var(--muted); }
+
+.contact-form {
+  display: grid;
+  gap: 12px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #d5e0e5;
+  border-radius: 5px;
+  font: inherit;
+}
+
+.contact-form textarea { min-height: 120px; resize: vertical; }
+
+.contact-form button {
+  border: 0;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+footer {
+  background: #061f32;
+  color: white;
+  padding: 30px 7%;
+  text-align: center;
+}
+
+footer p { color: #bdcbd3; font-size: 13px; }
+
+@media(max-width:700px) {
+  header { flex-direction: column; gap: 12px; }
+  nav { flex-wrap: wrap; justify-content: center; gap: 13px; }
+  nav a { font-size: 12px; }
+  .hero { min-height: 490px; padding: 75px 7%; }
+  .about-grid, .contact-grid { grid-template-columns: 1fr; }
+  .services-grid { grid-template-columns: 1fr; }
+  .why-grid { grid-template-columns: 1fr; }
+  section { padding: 58px 6%; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <a href="#home" style="color:white">
+    <div class="logo">MXP<span>.</span>
+      <small>LOGISTICS & CONSTRUCTION</small>
+    </div>
+  </a>
+  <nav>
+    <a href="#home">HOME</a>
+    <a href="#about">ABOUT</a>
+    <a href="#services">SERVICES</a>
+    <a href="#contact">CONTACT</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">YOUR BUSINESS PARTNER</div>
+    <h1>Moving Today.<br><span>Building Tomorrow.</span></h1>
+    <p>
+      MXP Logistics and Construction is focused on providing
+      professional logistics, construction and business solutions
+      to clients across South Africa.
+    </p>
+    <a href="#services" class="btn">Explore Our Services</a>
+    <a href="#contact" class="btn btn-outline">Contact MXP</a>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="about-grid">
+    <div>
+      <div class="eyebrow">GET TO KNOW US</div>
+      <h2>About MXP</h2>
+      <p>
+        MXP Logistics and Construction is a South African
+        business focused on delivering dependable business,
+        logistics and construction solutions.
+      </p>
+      <p>
+        Our vision is to build lasting relationships with
+        customers through professionalism, quality service,
+        reliability and a commitment to excellence.
+      </p>
+      <p>
+        We aim to become a trusted business partner for
+        organisations, contractors and private clients.
+      </p>
+    </div>
+    <img class="about-image"
+      src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=85"
+      alt="Modern commercial infrastructure">
+  </div>
+</section>
+
+<section id="services">
+  <div class="section-title">
+    <div class="eyebrow">WHAT WE DO</div>
+    <h2>Our Services</h2>
+    <p>Business solutions designed to support projects,
+    organisations and communities.</p>
+  </div>
+
+  <div class="services-grid">
+
+    <article class="service-card">
+      <div class="service-icon">🚛</div>
+      <h3>Logistics & Transport</h3>
+      <p>Logistics coordination, transportation solutions,
+      deliveries and material movement.</p>
+    </article>
+
+    <article class="service-card">
+      <div class="service-icon">🏗️</div>
+      <h3>Construction</h3>
+      <p>Construction-related services, project support,
+      building and infrastructure solutions.</p>
+    </article>
+
+    <article class="service-card">
+      <div class="service-icon">📦</div>
+      <h3>Supply & Procurement</h3>
+      <p>Supply solutions and procurement support
+      for business and project requirements.</p>
+    </article>
+
+    <article class="service-card">
+      <div class="service-icon">📋</div>
+      <h3>Project Support</h3>
+      <p>Business coordination, project administration
+      and operational support.</p>
+    </article>
+
+  </div>
+</section>
+
+<section class="why">
+  <div class="section-title">
+    <div class="eyebrow">THE MXP APPROACH</div>
+    <h2>Why Work With MXP?</h2>
+    <p>Building business relationships through
+    professionalism and commitment.</p>
+  </div>
+
+  <div class="why-grid">
+    <div class="why-item">
+      <h3>Reliability</h3>
+      <p>We value dependable service and
+      professional business relationships.</p>
+    </div>
+    <div class="why-item">
+      <h3>Quality</h3>
+      <p>We are committed to quality-focused
+      service and continuous improvement.</p>
+    </div>
+    <div class="why-item">
+      <h3>Partnership</h3>
+      <p>We believe in building lasting
+      relationships with our clients.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Let's Build Something Together</h2>
+  <p>Contact MXP Logistics and Construction
+  to discuss your business requirements.</p>
+  <a href="#contact" class="btn">Request an Enquiry</a>
+</section>
+
+<section id="contact">
+  <div class="section-title">
+    <div class="eyebrow">GET IN TOUCH</div>
+    <h2>Contact MXP</h2>
+    <p>We welcome enquiries from prospective
+    customers, organisations and business partners.</p>
+  </div>
+
+  <div class="contact-grid">
+    <div class="contact-info">
+      <h3>Let's Talk Business</h3>
+      <p><strong>Business:</strong> MXP Logistics and Construction</p>
+      <p><strong>Location:</strong> South Africa</p>
+      <p><strong>Telephone:</strong> Contact details to be added</p>
+      <p><strong>Email:</strong> Contact email to be added</p>
+      <p>Our contact information will be updated
+      before the official website launch.</p>
+    </div>
+
+    <form class="contact-form"
+      onsubmit="event.preventDefault(); alert('Thank you. Please contact MXP directly using its verified business contact details. The enquiry form will be activated during final setup.');">
+      <input type="text" placeholder="Your name" required>
+      <input type="email" placeholder="Your email address" required>
+      <input type="text" placeholder="Subject" required>
+      <textarea placeholder="Tell us about your enquiry" required></textarea>
+      <button type="submit" class="btn">Submit Enquiry</button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="logo">MXP<span>.</span></div>
+  <p>LOGISTICS AND CONSTRUCTION</p>
+  <p>Moving Today | Building Tomorrow</p>
+  <p style="margin-top:15px">
+    © <span id="year"></span> MXP Logistics and Construction.
+    All rights reserved.
+  </p>
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+</script>
+
+</body>
+</html>
